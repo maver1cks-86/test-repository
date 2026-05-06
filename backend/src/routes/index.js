@@ -1,0 +1,33 @@
+const express = require('express');
+const router = express.Router();
+const projectRoutes = require('./project.routes');
+const researchProjectRoutes = require('./researchProject.routes');
+const researchRoutes = require('./research.routes');
+const journalRoutes = require('./journal.routes');
+const conferenceRoutes = require('./conference.routes');
+const bookchapterRoutes = require('./bookchapter.routes');
+const publicationsRoutes = require('./publications.routes');
+const academicProjectsRoutes = require('./academicProjects.routes');
+const searchRoutes = require('./search.routes');
+const iprRoutes = require('./ipr.routes');
+const achievementsRoutes = require('./achievements.routes');
+const personsRoutes = require('./persons.routes');
+const adminRoutes = require('./admin.routes');
+const rpRoutes = require('./rp.routes');
+
+router.use('/projects', projectRoutes);
+router.use('/research-projects', researchProjectRoutes);
+router.use('/research', researchRoutes);
+router.use('/journals', journalRoutes);
+router.use('/conferences', conferenceRoutes);
+router.use('/bookchapters', bookchapterRoutes);
+router.use('/publications', publicationsRoutes);
+router.use('/academic-projects', academicProjectsRoutes);
+router.use('/search', searchRoutes);
+router.use('/ipr', iprRoutes);
+router.use('/achievements', achievementsRoutes);
+router.use('/persons', personsRoutes);
+router.use('/admin', adminRoutes);
+router.use('/rp', rpRoutes);
+
+module.exports = router;
