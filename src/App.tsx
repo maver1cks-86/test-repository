@@ -8,8 +8,8 @@ import { GoogleOAuthProvider } from "@react-oauth/google";
 import { useAuth } from "@/hooks/useAuth";
 import { MainLayout } from "@/components/layout/MainLayout";
 import Index from "./pages/Index";
-import OngoingProjects from "./pages/OngoingProjects";
-import CompletedProjects from "./pages/CompletedProjects";
+//import OngoingProjects from "./pages/OngoingProjects";
+//import CompletedProjects from "./pages/CompletedProjects";
 import DepartmentProjects from "./pages/DepartmentProjects";
 import Analytics from "./pages/Analytics";
 import Publications from "./pages/Publications";
@@ -67,7 +67,7 @@ function AdminRoute({ children }: { children: ReactNode }) {
   return <>{children}</>;
 }
 
-function AdminOrFacultyRoute({ children }: { children: ReactNode }) {
+function  AdminOrFacultyRoute({ children }: { children: ReactNode }) {
   const { user, loading } = useAuth();
   if (loading) return null;
   if (!user) return <Navigate to="/login" replace />;
@@ -101,8 +101,8 @@ const App = () => (
                   <MainLayout>
                     <Routes>
                       <Route path="/" element={<Index />} />
-                      <Route path="/ongoing-projects" element={<OngoingProjects />} />
-                      <Route path="/completed-projects" element={<CompletedProjects />} />
+                      {/*<Route path="/ongoing-projects" element={<OngoingProjects />} />*/}
+                      {/*<Route path="/completed-projects" element={<CompletedProjects />} />*/}
                       <Route path="/department-projects" element={<DepartmentProjects />} />
                       <Route path="/analytics" element={<Analytics />} />
                       <Route path="/publications" element={<Publications />} />
@@ -136,7 +136,7 @@ const App = () => (
                       <Route path="/ipr/add" element={<AdminRoute><IPRAdd /></AdminRoute>} />
                       <Route path="/ipr/:id/edit" element={<AdminRoute><IPRAdd /></AdminRoute>} />
                       <Route path="/ipr/:id" element={<IPRDetail />} />
-                      <Route path="/rp" element={<RpList />} />
+                     <Route path="/rp" element={<RpList />} /> 
                       <Route path="/rp/add" element={<AdminOrFacultyRoute><RpCreate /></AdminOrFacultyRoute>} />
                       <Route path="/rp/:id/edit" element={<AdminOrFacultyRoute><RpCreate /></AdminOrFacultyRoute>} />
                       <Route path="/rp/:id" element={<RpDetail />} />

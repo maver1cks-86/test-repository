@@ -1,4 +1,4 @@
-import { useParams, useNavigate } from "react-router-dom";
+/* import { useParams, useNavigate } from "react-router-dom";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
 import axiosInstance from "@/services/api";
 import { Badge } from "@/components/ui/badge";
